@@ -3,7 +3,7 @@ ArmchairExpert uses an embedding structure similar to a traditional Markov-chain
 ![](https://s3.amazonaws.com/armchair-expert/images/WordRelationship.jpeg)
 
 ## Neighborhood Window
-In addition to this type of basic word embedding involving the relationships between directly connected words, the  embedding system also uses a window function which cuts the sentence into chunks, connecting words which are used in close proximity but not directly together:
+In addition to this type of basic word embedding involving the relationships between directly connected words, the  embedding system also uses a window function which cuts the sentence into chunks, connecting words which are used in close proximity but not directly together. Behind the scenes, this is done using an A->B relationship for each word with each other word in the window.
 ![](https://s3.amazonaws.com/armchair-expert/images/WordNeighbor.jpeg)
 
 ## Ratings
