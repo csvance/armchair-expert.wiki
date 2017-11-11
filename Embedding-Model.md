@@ -10,17 +10,11 @@ In addition to this type of basic word embedding involving the relationships bet
 - By having this division done before creating chunks, the resulting window is far more natural in representing embeddings than would have been possible by simply dividing into chunks.
 - Words that are not in a desirable embedding PoS are excluded from the chunk, such as pronouns, as their usage is purely generic, and not useful for this type of word embedding.
 - Each word in the chunk is iterated through against each other word, and if it is more than one word away from the other word, a neighbor relation is created between them.
-- By using these optimizations, we can achieve better performance than the Skip-gram model
-- Let w = window size
-- Let L = length of the text
-- armchair_complexity(w,L) = ((min(w,L) nCr 2)(min(w,L)/w)
-- armchair_complexity(8,4) = 14
-- armchair_complexity(8,8) = 28
-- armchair_complexity(8,16) = 56
-- sg_complexity(w,L) = (min(w,L) nCr 2)(L - min(w,L)/2)
-- sg_complexity(8,4) = 112
-- sg_complexity(8,8) = 112
-- sg_complexity(8,16) = 336
+- By using these optimizations, we can achieve better performance than the Skip-gram model with the same window size for minimal to no tradeoff.
+![](https://s3.amazonaws.com/armchair-expert/images/w2.png)
+![](https://s3.amazonaws.com/armchair-expert/images/w4.png)
+![](https://s3.amazonaws.com/armchair-expert/images/w8.png)
+![](https://s3.amazonaws.com/armchair-expert/images/w16.png)
 
 ## Ratings
 Individual words, neighborhood windows, and word relationships all have ratings, which correspond to how often they appear in text and how often humorous reactions are detected to them. These ratings affect how often the Markov Decision Process will decide to use them.
