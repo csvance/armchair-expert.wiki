@@ -1,4 +1,4 @@
-## TODO:
+## Planned:
 * Use machine learning to output more realistic sentence structures
 * Word Synthesis - Take highly rated words used together and combine them
 * Are we being told something or asked a question?
