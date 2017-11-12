@@ -15,7 +15,7 @@ In addition to this type of basic word embedding involving the relationships bet
 ## Ratings
 Individual words, neighborhood windows, and word relationships all have ratings, which correspond to how often they appear in text and how often humorous reactions are detected to them. These ratings affect how often the Markov Decision Process will decide to use them.
 
-## PoS
+## Part of Speech (PoS)
 Parts of Speech are embedded using an A->B relationship, which is also effected by frequency of use, but not reactions.
 
 ## Replies
