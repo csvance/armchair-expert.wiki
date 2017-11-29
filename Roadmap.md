@@ -1,7 +1,6 @@
 ## Planned:
-* Make reply generation sentence structure aware for capitalization purposes
+* **Move from relational database to word embedding neural networks**
 * Are we being told something or asked a question?
-* Refactor markov.py, use object oriented approach to response generation
 
 ## Complete:
 * ML powered understanding of capitalization using PoS and placement in sentence
