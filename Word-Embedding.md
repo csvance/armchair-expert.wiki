@@ -1,5 +1,5 @@
-## Ideas
-* Multiple embedding networks relating forwards from subject words (NOUN, VERB, HASHTAG) to PoS
+# Ideas
+## Multiple embedding networks relating forwards from subject words (NOUN, VERB, HASHTAG) to PoS
 ### NOUN
 `NOUN -> ADJ`
 `NOUN -> VERB`
