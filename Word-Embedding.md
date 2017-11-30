@@ -37,11 +37,9 @@
 
 ## Automated Training
 * All unsupervised training operations should be able to be called in an automated fashion:
-* PoS Tree
-* Capitalization
-* Word Embeddings
-
-## Scheduled Training
+* -PoS Tree
+* -Capitalization
+* -Word Embeddings
 * If the words in the embedding networks never change, the bot can become stale
 * Moving from a RDBMS model to a neural network model, updating weights based on reactions may not be completely intuitive, and we can't just add new words on the fly
 * The entire neural net should be regenerated for subject words every night
